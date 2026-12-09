@@ -6,3 +6,5 @@
 *.asv
 Logbook + Photos/IMG_0777.MOV
 Logbook + Photos/IMG_0778.MOV
+# Videos are too big for GitHub (100 MB limit)
+Logbook + Photos/Videos/
