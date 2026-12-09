@@ -21,10 +21,10 @@ void setup() {
 }
 
 void loop() {
-  for (uint8_t ch = 0; ch <= 7; ch++) {
+  for (uint8_t ch = 0; ch <= 1; ch++) {
     uint8_t value = ad7830.readADCsingle(ch, INTERNAL_REF_OFF_ADC_ON);
     Serial.print(value);
-    if (ch < 7) {
+    if (ch < 1) {
       Serial.print(",\t");
     }
   }
